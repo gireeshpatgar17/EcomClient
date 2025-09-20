@@ -1,7 +1,7 @@
 import axios from 'axios'
 
 // const API = 'https://ecom-server-coxu.onrender.com'
-const API = 'https://ecom-server-team-eskk.onrender.com'
+const API = 'https://ecomserver-r3it.onrender.com'
 
 
 const authLogin = (logindata: any) => axios.post(`${API}/users/login`, logindata)
